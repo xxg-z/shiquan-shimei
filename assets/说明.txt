@@ -1,0 +1,19 @@
+assets 目录说明
+
+bgm.ogg   —— 背景音乐（原创，由 tools/make_audio.py 程序合成，76.8 秒，自动循环播放）
+pop.wav   —— 消除音效（原创，由 tools/make_audio.py 程序合成，0.17 秒的“叮”声）
+cell.png  —— 数字背后的圆角方块贴图（项目自带）
+（可选）bg.jpg / bg.png    —— 整个屏幕的背景图，放进来自动加载
+（可选）home.jpg / home.png —— 起始页背景图
+
+背景音乐和音效都是本项目代码合成的原创素材，不包含任何网上下载的音乐。
+
+换音乐：用同名 bgm.ogg 覆盖（也兼容 bgm.mp3）——必须是 ogg 或 mp3，否则游戏里没有声音。
+换音效：覆盖 pop.wav（短促、0.3 秒以内最合适）。
+重新生成：在仓库根目录执行  python tools/make_audio.py
+
+音量：scripts/main.gd 里
+  BGM_VOLUME_DB = -13.0   背景音乐音量（越小越轻）
+  SFX_VOLUME_DB = -30.0   消除音效音量
+
+放好之后回到 Godot 编辑器等它导入完成，再按 F5。

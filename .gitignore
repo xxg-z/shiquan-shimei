@@ -1,35 +1,21 @@
-# Gradle files
-.gradle/
+# Godot 缓存
+.godot/
+
+# 导出产物
 build/
-.kotlin/
-
-# Local configuration file (sdk path, etc)
-local.properties
-
-# Log/OS Files
-*.log
-
-# Android Studio generated files and folders
-captures/
-.externalNativeBuild/
-.cxx/
-*.aab
 *.apk
-output-metadata.json
+*.aab
 
-# IntelliJ
-*.iml
-.idea/
-misc.xml
-deploymentTargetDropDown.xml
-render.experimental.xml
-
-# Keystore files
-*.jks
+# 签名文件（千万别提交）
 *.keystore
+*.jks
 
-# Google Services (e.g. APIs or Firebase)
-google-services.json
+# 本地环境
+local.properties
+*.log
+.idea/
+*.iml
 
-# Android Profiling
-*.hprof
+# Python 缓存
+__pycache__/
+*.pyc
